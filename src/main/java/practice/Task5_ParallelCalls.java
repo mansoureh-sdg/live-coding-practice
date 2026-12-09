@@ -2,7 +2,7 @@ package practice;
 
 import java.util.concurrent.CompletableFuture;
 
-public class Task4_ParallelCalls {
+public class Task5_ParallelCalls {
 
     static String slowTask(String name) {
         System.out.println("  shoroo: " + name + "   thread=" + Thread.currentThread().getName());
