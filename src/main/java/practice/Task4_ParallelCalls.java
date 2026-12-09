@@ -9,7 +9,8 @@ public class Task4_ParallelCalls {
         try {
             Thread.sleep(2000);
         } catch (InterruptedException e) {
-        }   // 2 sanie kar
+            System.out.println(e.getMessage());
+        }
         System.out.println("  tamoom: " + name);
         return name;
     }
