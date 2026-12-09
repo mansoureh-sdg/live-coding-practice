@@ -1,6 +1,5 @@
 package practice;
 
-import java.io.PrintStream;
 import java.math.BigDecimal;
 
 public class Task3_Deadlock {
