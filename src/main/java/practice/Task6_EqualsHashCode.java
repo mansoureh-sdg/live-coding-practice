@@ -9,8 +9,6 @@ import java.util.Set;
 
 public class Task6_EqualsHashCode {
     record Selection(String matchId, String outcome) {
-
-
     }
 
     public static void main(String[] args) {
