@@ -1,5 +1,6 @@
 package practice;
 
+import java.io.IOException;
 import java.math.BigDecimal;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -7,7 +8,9 @@ import java.util.Map;
 import java.util.Set;
 
 public class Task6_EqualsHashCode {
-     record Selection (String matchId , String outCome){
+    record Selection(String matchId, String outcome) {
+
+
     }
 
     public static void main(String[] args) {
@@ -22,4 +25,6 @@ public class Task6_EqualsHashCode {
         System.out.println("odds     = " + found + " (expected 2.50)");
         System.out.println(set.size() == 2 && found != null ? "PASS ✅" : "FAIL ❌");
     }
+
+
 }
