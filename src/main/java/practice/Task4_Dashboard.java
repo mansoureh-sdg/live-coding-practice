@@ -10,15 +10,18 @@ import java.util.function.Supplier;
 public class Task4_Dashboard {
 
     static String userService() {
-        sleep(1000);return "user:ali";
+        sleep(1000);
+        return "user:ali";
     }
 
     static String walletService() {
-        sleep(1000);throw new RuntimeException("wallet is down!");
+        sleep(1000);
+        throw new RuntimeException("wallet is down!");
     }
 
     static String betService() {
-        sleep(3000);return "bets:5";
+        sleep(3000);
+        return "bets:5";
     }
 
     static String loadDashboard(ExecutorService executor, long timeoutMs) {
